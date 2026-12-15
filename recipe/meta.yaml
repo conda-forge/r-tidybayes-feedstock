@@ -3,7 +3,7 @@
 
 package:
   name: r-tidybayes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1ccc481a430547f0134d32595d59c252a9469a2202cc5300306aa3bb4708290a
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
